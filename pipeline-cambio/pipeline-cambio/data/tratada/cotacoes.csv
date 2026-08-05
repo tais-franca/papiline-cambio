@@ -1,0 +1,3 @@
+moeda,moeda_destino,valor_compra,data_cotacao,time_last_updated,arquivo_origem
+USD,BRL,5.1,2026-08-05,1785888001,cotacoes_20260805T000214Z.json
+USD,EUR,0.868,2026-08-05,1785888001,cotacoes_20260805T000214Z.json
